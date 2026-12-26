@@ -7,6 +7,7 @@ import {
   useState,
   type ReactNode,
 } from 'react';
+import { MENU_ITEMS } from '../data/restaurant';
 import type {
   CartItem,
   CompletedOrder,
@@ -69,7 +70,13 @@ function readStorage<T>(key: string, fallback: T): T {
 
 export function StoreProvider({ children }: { children: ReactNode }) {
   const [route, setRoute] = useState<PageRoute>(() => parseRouteFromHash());
-  const [cart, setCart] = useState<CartItem[]>(() => readStorage<CartItem[]>(CART_STORAGE_KEY, []));
+  const [cart, setCart] = useState<CartItem[]>(() => {
+    const saved = readStorage<CartItem[]>(CART_STORAGE_KEY, []);
+    return saved.map((entry) => {
+      const freshItem = MENU_ITEMS.find((m) => m.id === entry.item.id);
+      return freshItem ? { ...entry, item: { ...entry.item, image: freshItem.image } } : entry;
+    });
+  });
   const [reservations, setReservations] = useState<TableReservation[]>(() =>
     readStorage<TableReservation[]>(RESERVATIONS_STORAGE_KEY, [])
   );
