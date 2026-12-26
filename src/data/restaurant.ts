@@ -1,9 +1,3 @@
-import heroEmberGrill from '../assets/images/hero_ember_grill_1798310133861.jpg';
-import interiorDiningRoom from '../assets/images/interior_dining_room_1798310135299.jpg';
-import dishTruffleBurger from '../assets/images/dish_truffle_burger_1798310133417.jpg';
-import dishRibeyeSteak from '../assets/images/dish_ribeye_steak_1798310133267.jpg';
-import dishHoneyWings from '../assets/images/dish_honey_wings_1798310134029.jpg';
-import dishTruffleFries from '../assets/images/dish_truffle_fries_1798310136218.jpg';
 import type { CustomerReview, MenuItem } from '../types';
 
 export const RESTAURANT_INFO = {
@@ -16,8 +10,10 @@ export const RESTAURANT_INFO = {
   lastSeating: 'Last kitchen order at 10:30 PM',
   phone: '(512) 555-0194',
   email: 'reservations@emberandoakgrill.com',
-  heroImage: heroEmberGrill,
-  diningRoomImage: interiorDiningRoom,
+  heroImage:
+    'https://images.unsplash.com/photo-1529692236671-f1f6cf9683ba?auto=format&fit=crop&w=1920&q=85',
+  diningRoomImage:
+    'https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1400&q=85',
 };
 
 export const MENU_ITEMS: MenuItem[] = [
@@ -31,7 +27,8 @@ export const MENU_ITEMS: MenuItem[] = [
     chefNote:
       'Griddled over glowing post-oak coals to lock in a mahogany crust, stacked inside a butter-toasted brioche bun and finished with flaky sea salt.',
     details: ['Double Wagyu Beef', 'Aged Sharp Cheddar', 'House Black Truffle Aioli'],
-    image: dishTruffleBurger,
+    image:
+      'https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=1200&q=85',
     imageAlt:
       'Smoky Truffle Burger with double wagyu beef patties, melted aged cheddar, caramelized onions, and black truffle aioli on a dark slate plate.',
     prepTime: '14–18 min',
@@ -48,7 +45,8 @@ export const MENU_ITEMS: MenuItem[] = [
     chefNote:
       'Wet-aged for 28 days and seared directly above live Texas post-oak embers, rested in roasted garlic, thyme, and cultured butter.',
     details: ['12oz USDA Prime', 'Post-Oak Fire Grilled', 'Garlic Herb Compound Butter'],
-    image: dishRibeyeSteak,
+    image:
+      'https://images.unsplash.com/photo-1558030006-450675393462?auto=format&fit=crop&w=1200&q=85',
     imageAlt:
       '12oz Wood-Fired Ribeye Steak sliced on a cast-iron skillet topped with melting garlic herb butter and charred rosemary.',
     prepTime: '20–25 min',
@@ -64,7 +62,8 @@ export const MENU_ITEMS: MenuItem[] = [
     chefNote:
       'Air-dried overnight for shatter-crisp skin, flash-fried and glazed in warm Hill Country wildflower honey infused with aged cayenne pepper.',
     details: ['10 Bone-In Wings', 'Wildflower Honey & Chili Glaze', 'House Herb Dip'],
-    image: dishHoneyWings,
+    image:
+      'https://images.unsplash.com/photo-1567620832903-9fc6debc209f?auto=format&fit=crop&w=1200&q=85',
     imageAlt:
       'Ten crispy honey buffalo chicken wings glazed in spicy amber honey sauce on a dark stoneware platter.',
     prepTime: '12–15 min',
@@ -80,7 +79,8 @@ export const MENU_ITEMS: MenuItem[] = [
     chefNote:
       'Double-cooked Kennebec potatoes tossed hot from the fryer with aromatic black truffle oil, aged Parmigiano-Reggiano ribbons, and fresh thyme.',
     details: ['Hand-Cut Potatoes', 'Shaved Aged Parmesan', 'White & Black Truffle Oil'],
-    image: dishTruffleFries,
+    image:
+      'https://images.unsplash.com/photo-1541592106381-b31e9677c0e5?auto=format&fit=crop&w=1200&q=85',
     imageAlt:
       'Loaded Truffle Fries served in a dark charcoal stoneware bowl topped with shaved parmesan curls and fresh herbs.',
     prepTime: '8–12 min',
