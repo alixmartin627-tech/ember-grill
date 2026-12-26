@@ -1,0 +1,6 @@
+{
+  "name": "Ember & Oak Grill",
+  "description": "Luxury wood-fired gourmet burger and grill restaurant in Austin, TX featuring wagyu burgers, oak-grilled prime ribeye, table reservations, and online ordering.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

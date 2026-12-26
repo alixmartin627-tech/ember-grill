@@ -1,0 +1,75 @@
+@import "tailwindcss";
+
+@theme {
+  --color-charcoal: #0f0f0f;
+  --color-charcoal-elevated: #161513;
+  --color-charcoal-surface: #1d1b18;
+  --color-charcoal-border: #2c2722;
+  --color-amber-gold: #e09f3e;
+  --color-amber-gold-hover: #eab056;
+  --color-amber-gold-muted: #c2872f;
+  --color-cream: #f5efe4;
+  --color-cream-soft: #d2c7b7;
+  --color-cream-muted: #9e9384;
+
+  --font-display: "Cormorant Garamond", Georgia, Cambria, serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+@layer base {
+  html {
+    background-color: #0f0f0f;
+    color: #f5efe4;
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    background-color: #0f0f0f;
+    color: #f5efe4;
+    overflow-x: hidden;
+  }
+
+  ::selection {
+    background-color: rgba(224, 159, 62, 0.28);
+    color: #f5efe4;
+  }
+
+  input,
+  select,
+  textarea {
+    color-scheme: dark;
+  }
+}
+
+/* Subtle custom scrollbar matching charcoal and amber */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0f0f0f;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #2c2722;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #473e34;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
