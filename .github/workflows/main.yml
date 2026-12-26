@@ -3,6 +3,7 @@ name: Deploy Vite to GitHub Pages
 on:
   push:
     branches: ["main"]
+  workflow_dispatch:
 
 permissions:
   contents: read
@@ -17,8 +18,8 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 20
-      - run: npm install
-      - run: npm run build -- --base=/ember-grill/
+      - run: npm install --legacy-peer-deps
+      - run: npx vite build --base=/ember-grill/
       - uses: actions/upload-pages-artifact@v3
         with:
           path: ./dist
